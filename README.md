@@ -1,6 +1,6 @@
 # 🔐 FreelanceChain — Decentralised Freelancer Escrow & Reputation System
 
-[![CI](https://github.com/YOUR_USERNAME/freelancechain/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/freelancechain/actions/workflows/ci.yml)
+[![CI](https://github.com/mihirshirolkar00-bot/Decentralised/actions/workflows/ci.yml/badge.svg)](https://github.com/mihirshirolkar00-bot/Decentralised/actions/workflows/ci.yml)
 [![Vercel](https://img.shields.io/badge/deployed-Vercel-black?logo=vercel)](https://freelancechain.vercel.app)
 [![Stellar Testnet](https://img.shields.io/badge/network-Stellar%20Testnet-blue)](https://stellar.org)
 
@@ -104,7 +104,7 @@ cargo install --locked stellar-cli --features opt
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/freelancechain
+git clone https://github.com/mihirshirolkar00-bot/Decentralised
 cd freelancechain
 
 # 2. Run contract tests
@@ -173,19 +173,19 @@ npm run build
 
 ### Mobile Responsive UI
 
-> _Add screenshot here after deployment_
+![Dashboard](screenshot/ui1.PNG)
 
-```
-[ Screenshot: mobile-responsive.png ]
-```
+![Jobs Page](screenshot/ui2.PNG)
+
+![Disputes Page](screenshot/ui3.PNG)
+
+![Reputation Page](screenshot/ui4.PNG)
+
+![Create Job](screenshot/ui5.PNG)
 
 ### CI/CD Pipeline
 
-> _Add screenshot here after first successful run_
-
-```
-[ Screenshot: ci-pipeline.png ]
-```
+> _Add screenshot after first successful GitHub Actions run_
 
 ---
 
