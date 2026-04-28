@@ -108,9 +108,7 @@ git clone https://github.com/YOUR_USERNAME/freelancechain
 cd freelancechain
 
 # 2. Run contract tests
-cargo test --all --features testutils
-
-# 3. Install frontend dependencies
+cargo test -p flt-token -p reputation -p dispute -p escrow --features testutils
 cd frontend && npm install
 
 # 4. Copy env file
@@ -195,7 +193,7 @@ npm run build
 
 GitHub Actions runs on every push to `main`:
 
-1. **Contract Tests** — `cargo test --all --features testutils`
+1. **Contract Tests** — `cargo test -p flt-token -p reputation -p dispute -p escrow --features testutils`
 2. **Clippy Lint** — `cargo clippy -- -D warnings`
 3. **Frontend Build** — `npm run build`
 4. **Deploy to Vercel** — auto-deploys on `main` branch
